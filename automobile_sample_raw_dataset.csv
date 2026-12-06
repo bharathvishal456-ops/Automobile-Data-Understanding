@@ -1,0 +1,22 @@
+Vehicle_ID,Model,Year,Fuel_Type,Timestamp,Speed,Speed_Unit,Engine_RPM,Coolant_Temp_C,Fuel_Used_L_per_100km,Mileage_km_per_l
+VH001,Tata Nexon,2022,Diesel,2026-11-01 08:00,42.0,km/h,1850,88,6.2,32.3
+VH002,Maruti Swift,2021,Petrol,2026-11-01 08:05,55.0,km/h,2100,91,5.1,18.4
+VH003,Hyundai i20,2023,Petrol,2026-11-01 08:10,60.0,km/h,1950,89,5.5,17.2
+VH004,Mahindra XUV300,2020,Diesel,2026-11-01 08:15,70.0,km/h,2200,94,6.8,20.1
+VH005,Honda City,2022,Petrol,2026-11-01 08:20,65.0,km/h,2000,90,5.9,16.8
+VH006,Kia Sonet,2024,Diesel,2026-11-01 08:25,48.0,km/h,1750,86,6.0,19.5
+VH007,Toyota Glanza,2021,Petrol,2026-11-01 08:30,50.0,km/h,1800,87,4.8,20.0
+VH008,Tata Altroz,2023,Diesel,2026-11-01 08:35,72.0,km/h,2300,96,6.5,21.4
+VH009,Maruti Baleno,2022,petrol,2026-11-01 08:40,58.0,km/h,2050,90,5.2,19.1
+VH010,Hyundai Venue,2021,Diesel,2026-11-01 08:45,80.0,km/h,2400,98,7.1,18.7
+VH011,Honda Amaze,2020,Petrol,2026-11-01 08:50,45.0,km/h,1650,85,4.9,18.9
+VH012,Renault Kiger,2023,Petrol,2026-11-01 08:55,62.0,km/h,2150,92,5.7,17.5
+VH013,Tata Punch,2024,Petrol,2026-11-01 09:00,52.0,km/h,1900,88,5.4,20.2
+VH014,Ford Figo,2018,Diesel,2026-11-01 09:05,90.0,km/h,2600,101,7.4,22.0
+VH015,Toyota Innova,2019,Diesel,2026-11-01 09:10,75.0,km/h,2250,95,8.2,14.5
+VH016,Maruti Swift,2021,Petrol,2026-11-01 08:05,55.0,km/hr,2100,91,5.1,18.4
+VH017,Hyundai i20,2023,Petrol,2026-11-01 09:20,,km/h,1950,89,5.5,17.2
+VH018,Tata Nexon,2022,Diesel,2026-11-01 09:25,110.0,km/h,3100,112,8.9,32.3
+VH019,Mahindra XUV300,2020,Diesel,2026-11-01 09:30,-5.0,km/h,2200,94,6.8,20.1
+VH020,Kia Sonet,2024,Diesel,2026-11-01 09:35,48.0,km/h,1750,86,,19.5
+VH021,Tata Altroz,2023,Diesel,2026-11-01 08:35,72.0,km/h,2300,96,6.5,21.4
